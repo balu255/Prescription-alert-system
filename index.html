@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prescription List</title>
+</head>
+<body>
+    <h2>Patient Prescriptions</h2>
+    <a href="/add">Add Patient</a>
+    <ul>
+        {% for patient in patients %}
+        <li>
+            {{ patient.name }} - Expires on: {{ patient.expiry_date }}
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
